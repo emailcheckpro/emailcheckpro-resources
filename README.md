@@ -1,6 +1,6 @@
 # EmailCheckPro resources
 
-Official technical resources, guides and developer articles for **EmailCheckPro** — email deliverability and email avatar checks.
+Official technical resources, guides and developer articles for **EmailCheckPro** — real-time email deliverability, email avatar and email-to-name checks.
 
 - **Website:** https://emailcheckpro.com
 - **Blog:** https://emailcheckpro.com/blog
@@ -18,16 +18,17 @@ The canonical version of every product fact lives on the website. Where an artic
 
 ## Official API example repositories
 
-One repository per product, each with an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
+Each repository has an OpenAPI contract, a machine-readable `product.json`, an `llms.txt` summary and runnable examples in seven languages.
 
 | Product | Shape | Repository |
 |---|---|---|
 | [Email Deliverability Check](https://github.com/emailcheckpro/email-deliverability-checker-api) | Realtime | `email-deliverability-checker-api` |
 | [Email Avatar Check](https://github.com/emailcheckpro/email-avatar-checker-api) | Realtime | `email-avatar-checker-api` |
-| [Email Bulk Avatar Check](https://github.com/emailcheckpro/email-bulk-avatar-api) | Bulk (async) | `email-bulk-avatar-api` |
-| [Email Bulk Deliverability Check](https://github.com/emailcheckpro/email-bulk-deliverability-api) | Bulk (async) | `email-bulk-deliverability-api` |
+| [Email Deliverability Check](https://github.com/emailcheckpro/email-bulk-deliverability-api) | Bulk (async) | `email-bulk-deliverability-api` |
+| [Email Avatar Check](https://github.com/emailcheckpro/email-bulk-avatar-api) | Bulk (async) | `email-bulk-avatar-api` |
+| [Email to Name](https://github.com/emailcheckpro/email-to-name-api) | Bulk (async) | `email-to-name-api` |
 
-A **realtime** check answers inside the same HTTP response (`POST /api/v1/check`, or `POST /api/v1/batch-check` for up to 100 identifiers). A **bulk task** takes a file and answers later (`POST /api/v1/bulk-tasks`). They are separate endpoints and are not interchangeable.
+A **realtime** check answers inside the same HTTP response (`POST /api/v1/check`, or `POST /api/v1/batch-check` for several identifiers). A **bulk task** takes a file and answers later (`POST /api/v1/bulk-tasks`). Base URL `https://api.emailcheckpro.com`.
 
 ## Responsible use
 
